@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- ═══ SEO — Métadonnées essentielles ═══ -->
+<meta name="description" content="7 fiches de séance pédagogiques optimisées pour le titre professionnel Médiateur Numérique RNCP 40695 — MODE 83 Draguignan — Promotion 2026-2027. Couvre 7 publics : enfants, collégiens, lycéens, adultes, seniors, familles, handicap.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Jean-Claude Lugo — MODE 83 Draguignan">
+
+<!-- ═══ BONNES PRATIQUES — Theme & Favicon corrigé ═══ -->
+<meta name="theme-color" content="#0B1D3A">
+<meta name="color-scheme" content="dark">
+
+<!-- ═══ OPEN GRAPH (SEO social) ═══ -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fiches de Séance — Médiateur Numérique 2026-2027 | MODE 83">
+<meta property="og:description" content="7 fiches pédagogiques optimisées pour le titre professionnel Médiateur Numérique RNCP 40695. Conçues pour le jury et tous les publics.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="MODE 83 — Centre de formation numérique">
+
+<!-- ═══ PERFORMANCE — Preconnect manquant ═══ -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
+
+<link rel="icon" type="image/png" href="images/favicon.png">
+
+<title>Fiches de Séance — Médiateur Numérique 2026-2027 | MODE 83</title>
+
+<style>
+:root {
+  --navy: #0B1D3A;
+  --deep: #122647;
+  --blue: #2563EB;
+  --accent: #D4A853;
+  --gold: #F0C96B;
+  --gold-dim: rgba(212,168,83,0.15);
+  --teal: #0EA5E9;
+  --surface: #0F2039;
+  --card: rgba(18,38,71,0.6);
+  --text: #E8EDF5;
+  --muted: #94ADCC;
+  --border: rgba(212,168,83,0.2);
+  --radius: 20px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  background: var(--navy);
+  color: var(--text);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.skip-link {
+  position: absolute; top: -100%; left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent); color: var(--navy);
+  padding: 0.75rem 1.5rem; border-radius: 0 0 8px 8px;
+  font-weight: 700; z-index: 9999;
+  text-decoration: none; font-size: 0.9rem;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* ═══ BACKGROUND ═══ */
+.bg-mesh {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 10%, rgba(37,99,235,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 80% 80%, rgba(212,168,83,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse 50% 40% at 50% 50%, rgba(14,165,233,0.06) 0%, transparent 50%);
+}
+
+.grain {
+  position: fixed; inset: 0; z-index: 1; pointer-events: none; opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ═══ LAYOUT ═══ */
+.container {
+  position: relative; z-index: 2;
+  max-width: 1200px; margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* ═══ HERO ═══ */
+.hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center;
+  text-align: center;
+  padding: 4rem 2rem;
+  position: relative;
+}
+
+.hero::before {
+  content: ''; position: absolute;
+  width: 600px; height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212,168,83,0.08) 0%, transparent 70%);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  animation: pulse-glow 6s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  50% { transform: translate(-50%, -50%) scale(1.15); opacity: 0.6; }
+}
+
+.badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  background: var(--gold-dim);
+  font-size: 0.8rem; font-weight: 600;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 2rem;
+  animation: fadeDown 1s ease both;
+}
+
+.badge::before {
+  content: ''; width: 8px; height: 8px;
+  border-radius: 50%; background: var(--accent);
+  animation: blink 2s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; } 50% { opacity: 0.3; }
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  animation: fadeDown 1s 0.15s ease both;
+}
+
+.hero h1 .em {
+  font-style: italic; color: var(--accent);
+  background: linear-gradient(135deg, var(--accent), var(--gold));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero .subtitle {
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  color: var(--muted);
+  max-width: 680px;
+  line-height: 1.7;
+  margin-bottom: 3rem;
+  animation: fadeDown 1s 0.3s ease both;
+}
+
+.hero .subtitle strong { color: var(--text); font-weight: 600; }
+
+.scroll-hint {
+  animation: fadeDown 1s 0.6s ease both, bounce 2.5s 2s ease-in-out infinite;
+  display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+  color: var(--muted); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;
+}
+
+.scroll-hint svg { width: 20px; height: 20px; stroke: var(--accent); }
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); } 50% { transform: translateY(8px); }
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ═══ INTRO SECTION ═══ */
+.section { padding: 5rem 0; }
+
+.intro-block {
+  max-width: 860px; margin: 0 auto;
+  text-align: center;
+  padding: 4rem 3rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  backdrop-filter: blur(20px);
+  position: relative; overflow: hidden;
+}
+
+.intro-block::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--blue), var(--accent), var(--teal));
+}
+
+.intro-block h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem; font-weight: 700;
+  margin-bottom: 1.5rem; color: var(--text);
+}
+
+.intro-block h2 .em { font-style: italic; color: var(--accent); }
+
+.intro-block p {
+  color: var(--muted); line-height: 1.8;
+  font-size: 1.05rem; margin-bottom: 1rem;
+}
+
+.intro-block p strong { color: var(--text); }
+
+.intro-block .ref {
+  display: inline-block; margin-top: 1.5rem;
+  padding: 0.6rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem; color: var(--accent);
+  letter-spacing: 0.05em;
+}
+
+/* ═══ STATS ═══ */
+.stats {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem; margin: 4rem 0;
+}
+
+.stat {
+  text-align: center; padding: 2rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  backdrop-filter: blur(10px);
+}
+
+.stat .num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem; font-weight: 900;
+  background: linear-gradient(135deg, var(--accent), var(--gold));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.stat .label {
+  font-size: 0.85rem; color: var(--muted);
+  margin-top: 0.5rem; letter-spacing: 0.03em;
+}
+
+/* ═══ FICHES GRID ═══ */
+.fiches-title {
+  text-align: center; margin-bottom: 3.5rem;
+}
+
+.fiches-title h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  margin-bottom: 0.75rem;
+}
+
+.fiches-title h2 .em { font-style: italic; color: var(--accent); }
+
+.fiches-title p { color: var(--muted); font-size: 1.1rem; }
+
+.fiches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.fiche-card {
+  position: relative;
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  padding: 2rem;
+  backdrop-filter: blur(12px);
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  overflow: hidden;
+  cursor: pointer;
+  text-decoration: none; color: inherit; display: block;
+}
+
+.fiche-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: var(--card-accent, var(--blue));
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.fiche-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--card-accent, var(--accent));
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.3),
+    0 0 0 1px var(--card-accent, var(--accent)),
+    inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+.fiche-card:hover::before { opacity: 1; }
+
+.card-num {
+  position: absolute; top: 1.25rem; right: 1.5rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem; font-weight: 900;
+  opacity: 0.06; line-height: 1;
+  color: var(--text);
+}
+
+.card-icon {
+  width: 52px; height: 52px;
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 1.25rem;
+  background: var(--card-bg, rgba(37,99,235,0.12));
+  border: 1px solid var(--card-border, rgba(37,99,235,0.2));
+}
+
+.card-public {
+  font-size: 0.75rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--card-accent, var(--accent));
+  margin-bottom: 0.5rem;
+}
+
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.35rem; font-weight: 700;
+  line-height: 1.3; margin-bottom: 0.75rem;
+}
+
+.card-meta {
+  display: flex; gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.card-meta span {
+  font-size: 0.8rem; color: var(--muted);
+  display: flex; align-items: center; gap: 0.35rem;
+}
+
+.card-meta span svg { width: 14px; height: 14px; stroke: var(--muted); fill: none; stroke-width: 2; }
+
+.card-desc {
+  font-size: 0.9rem; color: var(--muted);
+  line-height: 1.6; margin-bottom: 1.25rem;
+}
+
+.card-keywords {
+  display: flex; flex-wrap: wrap; gap: 0.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.kw {
+  padding: 0.25rem 0.65rem;
+  border-radius: 100px;
+  font-size: 0.7rem; font-weight: 500;
+  letter-spacing: 0.02em;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: var(--muted);
+}
+
+.card-dl {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 100px;
+  font-size: 0.85rem; font-weight: 600;
+  background: var(--card-accent, var(--blue));
+  color: #fff;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+
+.card-dl svg { width: 16px; height: 16px; stroke: #fff; fill: none; stroke-width: 2.5; }
+
+.fiche-card:hover .card-dl {
+  transform: scale(1.05);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+/* Card accent colors */
+.fiche-card:nth-child(1) { --card-accent: #4CAF50; --card-bg: rgba(76,175,80,0.1); --card-border: rgba(76,175,80,0.2); }
+.fiche-card:nth-child(2) { --card-accent: #2196F3; --card-bg: rgba(33,150,243,0.1); --card-border: rgba(33,150,243,0.2); }
+.fiche-card:nth-child(3) { --card-accent: #9C27B0; --card-bg: rgba(156,39,176,0.1); --card-border: rgba(156,39,176,0.2); }
+.fiche-card:nth-child(4) { --card-accent: #F57C00; --card-bg: rgba(245,124,0,0.1); --card-border: rgba(245,124,0,0.2); }
+.fiche-card:nth-child(5) { --card-accent: #607D8B; --card-bg: rgba(96,125,139,0.1); --card-border: rgba(96,125,139,0.2); }
+.fiche-card:nth-child(6) { --card-accent: #E91E63; --card-bg: rgba(233,30,99,0.1); --card-border: rgba(233,30,99,0.2); }
+.fiche-card:nth-child(7) { --card-accent: #00BCD4; --card-bg: rgba(0,188,212,0.1); --card-border: rgba(0,188,212,0.2); }
+
+/* ═══ CONCLUSION ═══ */
+.conclusion {
+  max-width: 860px; margin: 3rem auto 0;
+  text-align: center;
+  padding: 4rem 3rem;
+  background: linear-gradient(135deg, rgba(212,168,83,0.08), rgba(37,99,235,0.08));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  position: relative; overflow: hidden;
+}
+
+.conclusion::after {
+  content: ''; position: absolute;
+  bottom: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--blue), var(--accent));
+}
+
+.conclusion .quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem; font-style: italic;
+  color: var(--accent); line-height: 1.6;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.conclusion .quote::before {
+  content: '\201C'; font-size: 4rem;
+  position: absolute; top: -1.5rem; left: -0.5rem;
+  opacity: 0.2; color: var(--accent);
+  font-family: 'Playfair Display', serif;
+}
+
+.conclusion h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem; font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.conclusion p {
+  color: var(--muted); line-height: 1.8;
+  font-size: 1.05rem; margin-bottom: 1rem;
+}
+
+.conclusion p strong { color: var(--text); }
+
+.conclusion .signature {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.conclusion .signature .name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem; font-weight: 700;
+  color: var(--accent);
+}
+
+.conclusion .signature .role {
+  font-size: 0.9rem; color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+/* ═══ FOOTER ═══ */
+footer {
+  text-align: center;
+  padding: 3rem 2rem 2rem;
+  color: #8A9FB8;
+  font-size: 0.8rem;
+  border-top: 1px solid rgba(255,255,255,0.04);
+  margin-top: 5rem;
+}
+
+footer .logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem; font-weight: 700;
+  color: #A8884A; 
+  margin-bottom: 0.5rem;
+}
+
+/* ═══ SCROLL ANIMATIONS ═══ */
+.reveal {
+  opacity: 0; transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1; transform: translateY(0);
+}
+
+/* ═══ BOUTON ASCENSEUR RETOUR HAUT ═══ */
+.elevator-btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 9998;
+  width: 56px;
+  height: 56px;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  background: rgba(18, 38, 71, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 168, 83, 0.3);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px) scale(0.9);
+  transition: opacity 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              visibility 0.4s,
+              transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.3s,
+              border-color 0.3s;
+  overflow: hidden;
+}
+
+.elevator-btn.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.elevator-btn:hover {
+  border-color: var(--accent);
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.5),
+    0 0 20px rgba(212, 168, 83, 0.15),
+    0 0 0 1px var(--accent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px) scale(1.05);
+}
+
+.elevator-btn:active {
+  transform: translateY(0) scale(0.97);
+}
+
+/* Icône cabine ascenseur */
+.elevator-btn .elevator-icon {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s;
+}
+
+.elevator-btn:hover .elevator-icon {
+  transform: translateY(-2px);
+}
+
+.elevator-btn .elevator-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 4px rgba(212, 168, 83, 0.3));
+  transition: stroke 0.3s, filter 0.3s;
+}
+
+.elevator-btn:hover .elevator-icon svg {
+  stroke: var(--gold);
+  filter: drop-shadow(0 0 8px rgba(240, 201, 107, 0.5));
+}
+
+/* Barre de progression ascenseur */
+.elevator-btn::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--gold));
+  transform: scaleX(var(--progress, 0));
+  transform-origin: left;
+  transition: transform 0.1s linear;
+  border-radius: 0 0 16px 16px;
+}
+
+/* Indicateur d'étage */
+.elevator-floor {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.55rem;
+  font-weight: 500;
+  color: var(--accent);
+  opacity: 0.7;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+
+/* Particules dorées lors de la montée */
+.elevator-btn.ascending {
+  animation: elevator-glow 0.6s ease-out;
+}
+
+@keyframes elevator-glow {
+  0% { box-shadow: 0 8px 32px rgba(0,0,0,0.4), 0 0 0 1px rgba(212,168,83,0.5), inset 0 1px 0 rgba(255,255,255,0.08); }
+  50% { box-shadow: 0 8px 32px rgba(0,0,0,0.4), 0 0 30px rgba(212,168,83,0.3), 0 0 0 2px var(--accent), inset 0 1px 0 rgba(255,255,255,0.08); }
+  100% { box-shadow: 0 8px 32px rgba(0,0,0,0.4), 0 0 0 1px rgba(212,168,83,0.3), inset 0 1px 0 rgba(255,255,255,0.08); }
+}
+
+/* Tooltip premium */
+.elevator-btn .tooltip {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(18, 38, 71, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 168, 83, 0.25);
+  border-radius: 10px;
+  padding: 0.5rem 0.85rem;
+  white-space: nowrap;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--accent);
+  letter-spacing: 0.03em;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s, transform 0.3s;
+  transform: translateY(-50%) translateX(8px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.elevator-btn .tooltip::after {
+  content: '';
+  position: absolute;
+  right: -6px;
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  width: 10px;
+  height: 10px;
+  background: rgba(18, 38, 71, 0.95);
+  border-right: 1px solid rgba(212, 168, 83, 0.25);
+  border-top: 1px solid rgba(212, 168, 83, 0.25);
+}
+
+.elevator-btn:hover .tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+/* ═══ SCROLLBAR PREMIUM — Chrome/Edge/Safari ═══ */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--navy);
+  border-left: 1px solid rgba(212, 168, 83, 0.08);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--blue), var(--accent), var(--teal), var(--gold), var(--accent), var(--blue));
+  background-size: 100% 300%;
+  border-radius: 100px;
+  border: 2px solid var(--navy);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--teal), var(--gold), var(--accent), var(--blue), var(--gold), var(--teal));
+  background-size: 100% 300%;
+  border: 1px solid var(--navy);
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(180deg, var(--accent), var(--gold));
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--navy);
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 768px) {
+  .stats { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+  .fiches-grid { grid-template-columns: 1fr; }
+  .intro-block, .conclusion { padding: 2.5rem 1.5rem; }
+  .hero { padding: 3rem 1.5rem; min-height: 90vh; }
+  .elevator-btn { bottom: 1.25rem; right: 1.25rem; width: 50px; height: 50px; border-radius: 14px; }
+  .elevator-btn .tooltip { display: none; }
+}
+
+@media (max-width: 480px) {
+  .stats { grid-template-columns: 1fr 1fr; }
+  .stat .num { font-size: 2.2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .elevator-btn,
+  .elevator-btn .elevator-icon,
+  .elevator-btn .tooltip,
+  .reveal { transition: none !important; animation: none !important; }
+  .reveal { opacity: 1; transform: none; }
+  .elevator-btn.ascending { animation: none !important; }
+  .badge, .hero h1, .hero .subtitle, .scroll-hint { animation: none !important; opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+  <a href="#fiches" class="skip-link">Aller au contenu principal</a>
+<div class="bg-mesh" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="badge">Promotion 2026 — 2027</div>
+  <h1>Fiches de Séance<br><span class="em">Médiateur Numérique</span></h1>
+  <p class="subtitle">
+    <strong>7 fiches pédagogiques optimisées</strong> pour le titre professionnel Médiateur Numérique,
+    conformes au référentiel <strong>RNCP 40695</strong> — conçues pour impressionner le jury
+    et accompagner <br> tous les publics vers l'autonomie numérique.
+  </p>
+  <div class="scroll-hint">
+    Découvrir les fiches
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </div>
+</section>
+
+<main id="fiches">
+
+<!-- ═══ INTRODUCTION ═══ -->
+<section class="section">
+  <div class="container">
+    <div class="intro-block reveal">
+      <h2>Bienvenue, futurs <span class="em">Médiateurs Numériques</span></h2>
+      <p>
+        Vous avez entre les mains un <strong>kit complet de fiches de séance</strong> pensé pour vous accompagner dans la préparation du <strong>titre professionnel Médiateur Numérique</strong> (arrêté du 20 mai 2025). <br> Chaque fiche a été optimisée pour répondre aux exigences du référentiel RNCP 40695 et notamment du <strong>CCP1  — Accompagner les publics vers un usage autonome des outils numériques et services en ligne</strong>.
+      </p>
+      <p>
+        Ces fiches ne sont pas de simples supports pédagogiques : elles sont conçues comme des <strong>outils professionnels</strong> que vous pourrez adapter, personnaliser et enrichir tout au long de votre formation. <br>Elles intègrent le vocabulaire attendu par le jury (<strong>aller-vers, diagnostic partagé, parcours usager, inclusion numérique, pratique réflexive, conception universelle</strong>…) et couvrent les <strong>7 publics clés</strong> que vous rencontrerez en tant que médiateur numérique.
+      </p>
+      <p>
+        Chaque fiche démontre votre capacité à <strong>adapter votre posture, vos outils et votre pédagogie</strong> en fonction du public — la compétence fondamentale du médiateur numérique.
+      </p>
+      <span class="ref">RNCP 40695 · CCP1 · CP3 · CP4 · CP5</span>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats">
+      <div class="stat reveal">
+        <div class="num">7</div>
+        <div class="label">Fiches de séance<br>optimisées</div>
+      </div>
+      <div class="stat reveal">
+        <div class="num">7</div>
+        <div class="label">Publics différents<br>couverts</div>
+      </div>
+      <div class="stat reveal">
+        <div class="num">1</div>
+        <div class="label">Page A4 paysage<br>par fiche</div>
+      </div>
+      <div class="stat reveal">
+        <div class="num">100%</div>
+        <div class="label">Conforme au<br>référentiel 2025</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FICHES ═══ -->
+<section class="section">
+  <div class="container">
+    <div class="fiches-title reveal">
+      <h2>Les 7 fiches <span class="em">de séance</span></h2>
+      <p>Cliquez sur une fiche pour la télécharger au format PDF (.pdf)</p>
+    </div>
+
+    <div class="fiches-grid">
+
+      <!-- FICHE 1 -->
+      <a class="fiche-card reveal" href="docs/1-fiche-seance-arduino-LED-enfants-6-10-ans-OPTIMISEE-1-PAGE.pdf" download>
+        <span class="card-num">01</span>
+        <div class="card-icon" role="img" aria-label="Enfants">👧</div>
+        <div class="card-public">Fiche 1 — Enfants</div>
+        <div class="card-title">Enfants 6-10 ans</div>
+        <div class="card-meta">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>1h30</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>12 participants</span>
+        </div>
+        <div class="card-desc">Découverte ludique avec gommettes, analogies concrètes, diplômes. Posture d'animation joyeuse et encourageante.</div>
+        <div class="card-keywords">
+          <span class="kw">Gommettes</span>
+          <span class="kw">Analogies</span>
+          <span class="kw">Diplômes</span>
+          <span class="kw">Ludique</span>
+        </div>
+        <span class="card-dl">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Télécharger .pdf
+        </span>
+      </a>
+
+      <!-- FICHE 2 -->
+      <a class="fiche-card reveal" href="docs/2-fiche-seance-arduino-LED-collegiens-11-15-ans-OPTIMISEE-1-PAGE.pdf" download>
+        <span class="card-num">02</span>
+        <div class="card-icon" role="img" aria-label="Collégiens">🧑‍💻</div>
+        <div class="card-public">Fiche 2 — Collégiens</div>
+        <div class="card-title">Collégiens 11-15 ans</div>
+        <div class="card-meta">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>2h00</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>12 participants</span>
+        </div>
+        <div class="card-desc">Autonomie progressive, essai-erreur, posture de retrait du médiateur. Pensée computationnelle et entraide.</div>
+        <div class="card-keywords">
+          <span class="kw">Autonomie</span>
+          <span class="kw">Essai-erreur</span>
+          <span class="kw">Entraide</span>
+          <span class="kw">Posture de retrait</span>
+        </div>
+        <span class="card-dl">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Télécharger .pdf
+        </span>
+      </a>
+
+      <!-- FICHE 3 -->
+      <a class="fiche-card reveal" href="docs/3-fiche-seance-arduino-LED-lyceens-etudiants-16-25-ans-OPTIMISEE-1-PAGE.pdf" download>
+        <span class="card-num">03</span>
+        <div class="card-icon" role="img" aria-label="Étudiants">🎓</div>
+        <div class="card-public">Fiche 3 — Lycéens / Étudiants</div>
+        <div class="card-title">Lycéens & Étudiants 16-25 ans</div>
+        <div class="card-meta">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>2h30</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>10 participants</span>
+        </div>
+        <div class="card-desc">Niveau technique relevé : loi d'Ohm, C/C++, PWM, monitoring série. Posture facilitateur, perspectives professionnelles.</div>
+        <div class="card-keywords">
+          <span class="kw">C/C++</span>
+          <span class="kw">Loi d'Ohm</span>
+          <span class="kw">IoT</span>
+          <span class="kw">Facilitateur</span>
+        </div>
+        <span class="card-dl">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Télécharger .pdf
+        </span>
+      </a>
+
+      <!-- FICHE 4 -->
+      <a class="fiche-card reveal" href="docs/4-fiche-seance-arduino-LED-adultes-insertion-26-59-ans-OPTIMISEE-1-PAGE.pdf" download>
+        <span class="card-num">04</span>
+        <div class="card-icon" role="img" aria-label="Adultes">💼</div>
+        <div class="card-public">Fiche 4 — Adultes en insertion</div>
+        <div class="card-title">Adultes en insertion 26-59 ans</div>
+        <div class="card-meta">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>2h00</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>8 participants</span>
+        </div>
+        <div class="card-desc">Remobilisation par le faire, fracture numérique, confiance. Posture bienveillante, jamais de mise en échec.</div>
+        <div class="card-keywords">
+          <span class="kw">Confiance</span>
+          <span class="kw">Remobilisation</span>
+          <span class="kw">Fracture numérique</span>
+          <span class="kw">Insertion</span>
+        </div>
+        <span class="card-dl">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Télécharger .pdf
+        </span>
+      </a>
+
+      <!-- FICHE 5 -->
+      <a class="fiche-card reveal" href="docs/5-fiche-seance-arduino-LED-seniors-60-ans-et-plus-OPTIMISEE-1-PAGE.pdf" download>
+        <span class="card-num">05</span>
+        <div class="card-icon" role="img" aria-label="Seniors">🤍</div>
+        <div class="card-public">Fiche 5 — Seniors</div>
+        <div class="card-title">Seniors 60 ans et +</div>
+        <div class="card-meta">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>2h30</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>6 participants</span>
+        </div>
+        <div class="card-desc">Découverte conviviale autour d'un café, lien social, lutte contre l'isolement. Patience, rythme ultra-adapté, loupes.</div>
+        <div class="card-keywords">
+          <span class="kw">Lien social</span>
+          <span class="kw">Convivialité</span>
+          <span class="kw">Illectronisme</span>
+          <span class="kw">Patience</span>
+        </div>
+        <span class="card-dl">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Télécharger .pdf
+        </span>
+      </a>
+
+      <!-- FICHE 6 -->
+      <a class="fiche-card reveal" href="docs/6-fiche-seance-arduino-LED-famille-parent-enfant-OPTIMISEE-1-PAGE.pdf" download>
+        <span class="card-num">06</span>
+        <div class="card-icon" role="img" aria-label="Famille">👨‍👧</div>
+        <div class="card-public">Fiche 6 — Famille</div>
+        <div class="card-title">Famille parent-enfant 7-12 ans</div>
+        <div class="card-meta">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>1h45</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>5 duos</span>
+        </div>
+        <div class="card-desc">Complicité intergénérationnelle, rôles répartis, parentalité numérique positive. Diplôme duo.</div>
+        <div class="card-keywords">
+          <span class="kw">Intergénérationnel</span>
+          <span class="kw">Complicité</span>
+          <span class="kw">Rôles partagés</span>
+          <span class="kw">Parentalité</span>
+        </div>
+        <span class="card-dl">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Télécharger .pdf
+        </span>
+      </a>
+
+      <!-- FICHE 7 -->
+      <a class="fiche-card reveal" href="docs/7-fiche-seance-arduino-LED-public-handicap-OPTIMISEE-1-PAGE.pdf" download>
+        <div class="card-icon" role="img" aria-label="Handicap">♿</div>
+        <div class="card-public">Fiche 7 — Public handicap</div>
+        <div class="card-title">Public en situation de handicap</div>
+        <div class="card-meta">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>2h00</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>6 + 2 accomp.</span>
+        </div>
+        <div class="card-desc">Conception universelle, multi-sensoriel, schémas tactiles, guidage main sur main. Estime de soi et inclusion.</div>
+        <div class="card-keywords">
+          <span class="kw">Conception universelle</span>
+          <span class="kw">Multi-sensoriel</span>
+          <span class="kw">Estime de soi</span>
+          <span class="kw">Inclusion</span>
+        </div>
+        <span class="card-dl">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Télécharger .pdf
+        </span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONCLUSION ═══ -->
+<section class="section">
+  <div class="container">
+    <div class="conclusion reveal">
+      <div class="quote">
+        Le médiateur numérique ne transmet pas un savoir : il allume une étincelle d'autonomie chez chaque personne qu'il accompagne.
+      </div>
+      <h2>Vous êtes prêts.</h2>
+      <p>
+        Ces 7 fiches de séance sont bien plus que des documents à présenter au jury. <br> Elles sont le reflet de ce que vous allez devenir : des <strong>professionnels capables d'adapter leur posture, leurs outils et leur pédagogie</strong> à chaque public, dans chaque situation.
+      </p>
+      <p>
+        De l'enfant de 6 ans qui colle sa première gommette sur un Arduino, au senior qui voit sa LED clignoter pour la première fois avec émotion, en passant par l'adulte en insertion qui retrouve <strong>confiance en sa capacité d'apprendre</strong> — vous serez là, à leurs côtés, avec la bonne posture au bon moment.
+      </p>
+      <p>
+        Le titre professionnel Médiateur Numérique n'est pas une fin, c'est un <strong>point de départ</strong>. <br> Vous rejoignez une communauté de professionnels engagés pour l'<strong>inclusion numérique de tous les citoyens</strong>. <br> Le Var, la France, et au-delà, ont besoin de médiateurs comme vous.
+      </p>
+      <p>
+        <strong>Travaillez avec passion, préparez-vous avec rigueur, et présentez-vous devant le jury avec fierté.</strong><br>
+        Vous avez tout ce qu'il faut pour réussir.
+      </p>
+      <div class="signature">
+        <div class="name">Jean-Claude Lugo</div>
+        <div class="role">Formateur & Médiateur Numérique — MODE 83, Draguignan<br>Promotion 2026 — 2027</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="logo-text">MODE 83</div>
+  <p>Centre de formation numérique — Draguignan, Var<br>
+  Titre Professionnel Médiateur Numérique · RNCP 40695 · Niveau 5<br>
+  © 2026 — Tous droits réservés</p>
+</footer>
+
+<!-- ═══ BOUTON ASCENSEUR RETOUR HAUT DE PAGE ═══ -->
+<button class="elevator-btn" id="elevatorBtn" type="button" aria-label="Retour en haut de page">
+  <span class="elevator-floor" id="elevatorFloor" aria-hidden="true"></span>
+  <span class="elevator-icon">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="3" y="2" width="18" height="20" rx="3" ry="3" stroke-width="1.5"/>
+      <line x1="12" y1="2" x2="12" y2="22" stroke-width="1" opacity="0.3"/>
+      <path d="M8 12l4-5 4 5" stroke-width="2"/>
+      <line x1="12" y1="7" x2="12" y2="17" stroke-width="2"/>
+    </svg>
+  </span>
+  <span class="tooltip" aria-hidden="true">Ascenseur ↑ Haut</span>
+</button>
+
+<script>
+// ═══ SCROLL REVEAL ═══
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ═══ ASCENSEUR PREMIUM — RETOUR HAUT DE PAGE ═══
+(function() {
+  const btn = document.getElementById('elevatorBtn');
+  const floorDisplay = document.getElementById('elevatorFloor');
+  let isScrolling = false;
+  let audioCtx = null;
+
+  // --- Initialiser AudioContext au premier clic (politique navigateur) ---
+  function getAudioCtx() {
+    if (!audioCtx) {
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    }
+    return audioCtx;
+  }
+
+  // --- Son DÉPART : "ding" grave + bruit de portes ---
+  function playDepartureSound() {
+    try {
+      const ctx = getAudioCtx();
+      const now = ctx.currentTime;
+
+      // Ding grave (fa4 ~349Hz)
+      const osc1 = ctx.createOscillator();
+      const gain1 = ctx.createGain();
+      osc1.type = 'sine';
+      osc1.frequency.setValueAtTime(349, now);
+      osc1.frequency.exponentialRampToValueAtTime(330, now + 0.15);
+      gain1.gain.setValueAtTime(0.35, now);
+      gain1.gain.exponentialRampToValueAtTime(0.001, now + 0.6);
+      osc1.connect(gain1);
+      gain1.connect(ctx.destination);
+      osc1.start(now);
+      osc1.stop(now + 0.6);
+
+      // Harmonique douce (octave supérieure)
+      const osc2 = ctx.createOscillator();
+      const gain2 = ctx.createGain();
+      osc2.type = 'sine';
+      osc2.frequency.setValueAtTime(698, now);
+      gain2.gain.setValueAtTime(0.12, now);
+      gain2.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
+      osc2.connect(gain2);
+      gain2.connect(ctx.destination);
+      osc2.start(now);
+      osc2.stop(now + 0.4);
+
+      // Bruit de porte (whoosh)
+      const bufSize = ctx.sampleRate * 0.3;
+      const buf = ctx.createBuffer(1, bufSize, ctx.sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < bufSize; i++) {
+        data[i] = (Math.random() * 2 - 1) * 0.05;
+      }
+      const noise = ctx.createBufferSource();
+      const noiseGain = ctx.createGain();
+      const filter = ctx.createBiquadFilter();
+      noise.buffer = buf;
+      filter.type = 'bandpass';
+      filter.frequency.setValueAtTime(800, now + 0.05);
+      filter.Q.value = 2;
+      noiseGain.gain.setValueAtTime(0.15, now + 0.05);
+      noiseGain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
+      noise.connect(filter);
+      filter.connect(noiseGain);
+      noiseGain.connect(ctx.destination);
+      noise.start(now + 0.05);
+      noise.stop(now + 0.35);
+    } catch(e) { /* Audio non supporté */ }
+  }
+
+  // --- Son ARRIVÉE : double "ding" cristallin (comme un vrai ascenseur) ---
+  function playArrivalSound() {
+    try {
+      const ctx = getAudioCtx();
+      const now = ctx.currentTime;
+
+      // Premier ding (sol5 ~784Hz)
+      const osc1 = ctx.createOscillator();
+      const gain1 = ctx.createGain();
+      osc1.type = 'sine';
+      osc1.frequency.setValueAtTime(784, now);
+      gain1.gain.setValueAtTime(0.3, now);
+      gain1.gain.exponentialRampToValueAtTime(0.001, now + 0.5);
+      osc1.connect(gain1);
+      gain1.connect(ctx.destination);
+      osc1.start(now);
+      osc1.stop(now + 0.5);
+
+      // Harmonique cristalline
+      const osc1b = ctx.createOscillator();
+      const gain1b = ctx.createGain();
+      osc1b.type = 'sine';
+      osc1b.frequency.setValueAtTime(1568, now);
+      gain1b.gain.setValueAtTime(0.08, now);
+      gain1b.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
+      osc1b.connect(gain1b);
+      gain1b.connect(ctx.destination);
+      osc1b.start(now);
+      osc1b.stop(now + 0.35);
+
+      // Second ding plus aigu (si5 ~988Hz) — décalé de 180ms
+      const osc2 = ctx.createOscillator();
+      const gain2 = ctx.createGain();
+      osc2.type = 'sine';
+      osc2.frequency.setValueAtTime(988, now + 0.18);
+      gain2.gain.setValueAtTime(0, now);
+      gain2.gain.setValueAtTime(0.3, now + 0.18);
+      gain2.gain.exponentialRampToValueAtTime(0.001, now + 0.7);
+      osc2.connect(gain2);
+      gain2.connect(ctx.destination);
+      osc2.start(now + 0.18);
+      osc2.stop(now + 0.7);
+
+      // Harmonique second ding
+      const osc2b = ctx.createOscillator();
+      const gain2b = ctx.createGain();
+      osc2b.type = 'sine';
+      osc2b.frequency.setValueAtTime(1976, now + 0.18);
+      gain2b.gain.setValueAtTime(0, now);
+      gain2b.gain.setValueAtTime(0.07, now + 0.18);
+      gain2b.gain.exponentialRampToValueAtTime(0.001, now + 0.55);
+      osc2b.connect(gain2b);
+      gain2b.connect(ctx.destination);
+      osc2b.start(now + 0.18);
+      osc2b.stop(now + 0.55);
+    } catch(e) { /* Audio non supporté */ }
+  }
+
+  // --- Calcul de l'étage virtuel ---
+  function getFloor() {
+    const scrollPercent = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
+    const floor = Math.max(0, Math.round((1 - scrollPercent) * 7));
+    return floor;
+  }
+
+  // --- Afficher/masquer le bouton + MAJ étage ---
+  function updateBtn() {
+    const scrollY = window.scrollY;
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = maxScroll > 0 ? scrollY / maxScroll : 0;
+
+    if (scrollY > 400) {
+      btn.classList.add('visible');
+    } else {
+      btn.classList.remove('visible');
+    }
+
+    btn.style.setProperty('--progress', progress.toFixed(3));
+    floorDisplay.textContent = 'É' + getFloor();
+  }
+
+  // --- Scroll ascenseur avec easing premium ---
+  function elevatorScroll() {
+    if (isScrolling) return;
+    isScrolling = true;
+
+    // Son de départ
+    playDepartureSound();
+
+    // Animation glow sur le bouton
+    btn.classList.add('ascending');
+    setTimeout(() => btn.classList.remove('ascending'), 600);
+
+    // Désactiver smooth scroll natif pour contrôler manuellement
+    document.documentElement.style.scrollBehavior = 'auto';
+
+    const startY = window.scrollY;
+    const startTime = performance.now();
+    // Durée proportionnelle à la distance (min 600ms, max 1800ms)
+    const duration = Math.min(1800, Math.max(600, startY * 0.6));
+
+    function easeOutExpo(t) {
+      return t === 1 ? 1 : 1 - Math.pow(2, -10 * t);
+    }
+
+    function step(currentTime) {
+      const elapsed = currentTime - startTime;
+      const t = Math.min(elapsed / duration, 1);
+      const eased = easeOutExpo(t);
+
+      window.scrollTo(0, startY * (1 - eased));
+
+      // MAJ indicateur d'étage pendant la montée
+      floorDisplay.textContent = 'É' + getFloor();
+      btn.style.setProperty('--progress', ((1 - t)).toFixed(3));
+
+      if (t < 1) {
+        requestAnimationFrame(step);
+      } else {
+        // Arrivé en haut !
+        window.scrollTo(0, 0);
+        document.documentElement.style.scrollBehavior = 'smooth';
+        isScrolling = false;
+        floorDisplay.textContent = 'É7';
+        btn.style.setProperty('--progress', '0');
+
+        // Son d'arrivée avec léger délai
+        setTimeout(playArrivalSound, 150);
+      }
+    }
+
+    requestAnimationFrame(step);
+  }
+
+  // --- Événements ---
+  let scrollTick = false;
+  window.addEventListener('scroll', function() {
+    if (!scrollTick) {
+      requestAnimationFrame(() => {
+        updateBtn();
+        scrollTick = false;
+      });
+      scrollTick = true;
+    }
+  }, { passive: true });
+
+  btn.addEventListener('click', elevatorScroll);
+
+  // Init
+  updateBtn();
+})();
+</script>
+</body>
+</html>
